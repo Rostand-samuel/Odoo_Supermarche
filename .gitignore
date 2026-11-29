@@ -1,0 +1,23 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+.venv/
+
+# Odoo runtime
+filestore/
+sessions/
+*.log
+
+# Secrets
+odoo.conf
+.env*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
